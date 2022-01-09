@@ -15,4 +15,4 @@
 
 
 ## Classes Diagram
-   <img src="https://github.com/netanellevine/The_Pokemon_game/blob/master/Project%20UML.puml">
+   <img src="https://github.com/netanellevine/The_Pokemon_game/blob/master/Project%20UML.png">
