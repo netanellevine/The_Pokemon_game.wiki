@@ -8,9 +8,10 @@
   c. DiGraph - file contains the Graph object.<br>
   d. GraphAlgo - file contains the GraphAlgo object.<br>
   e. node_data - file contains the node_data object.<br>
-  f. client - file contains the client object the api that is responsible of this program.<br>
-  g. utilities - file with some method to help the project.<br>
-  h. tests - this directory contains tests wev'e made for the project.<br>
+  f. Game - file contains the process of the game.
+  g. client - file contains the client object the api that is responsible of this program.<br>
+  h. utilities - file with some method to help the project.<br>
+  i. tests - this directory contains tests wev'e made for the project.<br>
 * Ex4_Server_V0.0.jar - the jar file that makes this program runnable.
 
 
