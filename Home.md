@@ -1,7 +1,7 @@
 
 # The Pokemon game
 
-## Overview
+## About
 In this task, we were asked to implement a program that simulates the most efficient way for an agent (single or more) to catch pokemon on 
 a directed weighted graph. There are 16 stages, 0-15, at the end of each stage you get a grade, the grade is set according to the 
 numbers of Pokemon that were caught (the higher, the better) and to the number of moves (the lower, the better).
