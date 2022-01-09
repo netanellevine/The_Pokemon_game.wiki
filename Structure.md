@@ -12,3 +12,7 @@
   g. utilities - file with some method to help the project.<br>
   h. tests - this directory contains tests wev'e made for the project.<br>
 * Ex4_Server_V0.0.jar - the jar file that makes this program runnable.
+
+
+## Classes Diagram
+   <img src="https://github.com/netanellevine/The_Pokemon_game/blob/master/Project%20UML.puml">
